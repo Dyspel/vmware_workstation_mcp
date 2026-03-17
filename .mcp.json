@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vmware": {
+      "command": "python3",
+      "args": ["/data4/ex-cc/vmmcp/vmware_mcp.py"]
+    }
+  }
+}
